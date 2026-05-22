@@ -1,0 +1,8 @@
+node_modules/
+dist/
+raw/
+wiki/
+code/
+*.py
+*.md
+.DS_Store

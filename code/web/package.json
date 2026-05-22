@@ -1,0 +1,27 @@
+{
+  "name": "zengchuan-buffett-kb",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"node server.js\" \"vite --port 5176 --host\"",
+    "dev:api": "node server.js",
+    "dev:web": "vite --port 5176 --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "d3": "^7.9.0",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.0",
+    "markdown-it": "^14.1.0",
+    "openai": "^4.77.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.0",
+    "concurrently": "^9.2.1",
+    "vite": "^6.0.0"
+  }
+}

@@ -1,0 +1,198 @@
+/* 曾川-巴菲特知识库 — 深邃蓝金设计系统 */
+
+:root {
+  --bg-primary: #FAFAFA;
+  --bg-secondary: #F2F2F4;
+  --bg-tertiary: #FFFFFF;
+  --bg-page: #E8E6E1;
+
+  --sidebar-bg: #191D2B;
+  --sidebar-border: #272C3E;
+  --sidebar-text: #D1D5E4;
+  --sidebar-text-secondary: #6C7293;
+  --sidebar-hover: #21263A;
+  --sidebar-active-bg: rgba(86, 141, 229, 0.14);
+  --sidebar-active: #568DE5;
+
+  --text-primary: #1A1A1A;
+  --text-secondary: #6B6B6B;
+  --text-tertiary: #9B9B9B;
+
+  --accent: #3B7DD8;
+  --accent-hover: #2B62AD;
+  --accent-light: rgba(59, 125, 216, 0.07);
+  --gold: #C5961B;
+  --gold-dark: #8B6914;
+  --gold-light: rgba(197, 150, 27, 0.08);
+  --gold-bright: #B8922A;
+
+  --color-concept: #3B7DD8;
+  --color-company: #47956A;
+  --color-person: #C5961B;
+  --color-interview: #7E5FAD;
+  --color-letter: #C2604A;
+
+  --border: #DCDCDC;
+  --border-light: #EAEAEA;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 22px;
+
+  --sidebar-width: 250px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+/* 卡片 */
+.card {
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+  padding: 24px;
+}
+
+/* 按钮 */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--accent-hover);
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: #1A1A1A;
+}
+
+.btn-gold:hover {
+  background: var(--gold-dark);
+  color: white;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.3);
+  color: white;
+}
+
+.btn-outline:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+/* 面包屑 */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-tertiary);
+  padding: 16px 0;
+}
+
+.breadcrumb a {
+  color: var(--text-secondary);
+}
+
+.breadcrumb a:hover {
+  color: var(--accent);
+}
+
+.breadcrumb span {
+  color: var(--text-tertiary);
+}
+
+/* 彩色标签 */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.badge-concept { background: rgba(59,125,216,0.1); color: var(--color-concept); }
+.badge-company { background: rgba(71,149,106,0.1); color: var(--color-company); }
+.badge-person { background: rgba(197,150,27,0.1); color: var(--color-person); }
+.badge-interview { background: rgba(126,95,173,0.1); color: var(--color-interview); }
+.badge-letter { background: rgba(194,96,74,0.1); color: var(--color-letter); }
+
+/* 过渡动画 */
+.fade-enter-active, .fade-leave-active {
+  transition: opacity 0.2s ease;
+}
+.fade-enter-from, .fade-leave-to {
+  opacity: 0;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
+
+.sidebar::-webkit-scrollbar {
+  width: 4px;
+}
+.sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.15);
+  border-radius: 2px;
+}
